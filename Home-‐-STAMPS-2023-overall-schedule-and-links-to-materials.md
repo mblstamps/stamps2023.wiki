@@ -1,6 +1,6 @@
 Welcome to the stamps2023 wiki!
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
   | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
 -- | -- | -- | -- | --
