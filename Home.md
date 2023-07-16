@@ -1,3 +1,5 @@
+# Schedule overview!
+
   | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
 -- | -- | -- | -- | --
 Wed 19 July |   | - | - | welcome reception
