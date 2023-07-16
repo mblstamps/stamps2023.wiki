@@ -1,7 +1,5 @@
 Welcome to the stamps2023 wiki!
 
-<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
   | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
 -- | -- | -- | -- | --
 Wed 19 July |   | - | - | welcome reception
