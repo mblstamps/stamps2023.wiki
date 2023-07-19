@@ -1,6 +1,46 @@
+
+<h1>Welcome to the STAMPS 2022 wiki!</h1>
+
+This page is the central hub for all things STAMPS 2023! 🙂 
+
+If you are participating in the course in any way, please review our [Code of Conduct](code-of-conduct), and visit our [Expectations](expectations) page. 
+
+For any help on the MBL campus, you can dial 0 from any of the campus phones and they'll direct you to the resource you need. A campus accessibility map, shuttle schedule, hours for facilities and more is available through the MBL App which is available for [Apple](https://apps.apple.com/us/app/mbl-mobile/id1110899103) and [Android](https://play.google.com/store/apps/details?id=edu.mbl.m) devices.
+
+**Emergency phone numbers**  
+- 911; x7911 (from MBL phones)
+- 508-289-7217 (security); x7217 (security from MBL phones) 
+
+**Course communication**  
+
+We will be using Slack for communication during the course. You should have received an email with an invite to our Slack group, but if not, please email Titus Brown at ctbrown@ucdavis.edu for access.
+
+
+## Before the course
+
+You will need to bring a laptop to actively participate in this course. Please see [here](pre-workshop-computer-info) for information on computer requirements and how to get onto the MBL wifi network. 
+
+## Accessing our cloud computers
+
+CTBFIX: Links to accessing our cloud computers can be found on this page: https://hackmd.io/@astrobiomike/STAMPS2022-cloud-links
+
+## Daily schedule links for STAMPS 2023
+
+* [19 July - Wednesday](#20)
+* [20 July - Thursday](#20)
+* [21 July – Friday](#21)  
+* [22 July – Saturday](#22)
+* [23 July - Sunday](#23)  
+* [24 July – Monday](#24)  
+* [25 July – Tuesday](#25)  
+* [26 July – Wednesday](#26)  
+* [27 July – Thursday](#27)  
+* [28 July – Friday](#28)  
+* [29 July – Saturday](#29)  
+
 # Schedule overview!
 
-  | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
+|  | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
 -- | -- | -- | -- | --
 Wed 19 July |   | - | - | welcome reception
 Thu 20 July | intro | Introductions and expectations | Data analysis in UNIX (??) | Data analysis with R (Hannah and Sarah)
@@ -14,3 +54,117 @@ Thu 27 July | adv | (TBD) | BioBakery et al (Curtis) | BioBakery et al (Curtis)
 Fri 28 July | closing thoughts | Wrap up topics; student questions | Wrap up summary + faculty panel | Farewell party
 Sat 29 July |   | (clean up and goodbyes) |   |  
 
+
+
+---
+
+## Workshop Instructors and Lecturers
+
+* [Titus Brown](http://ivory.idyll.org/lab/), University of California Davis
+* [Amy Willis](http://statisticaldiversitylab.com/), University of Washington
+* [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
+* [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center (remote)
+* [A. Murat Eren (Meren)](https://meren.org/), Helmholtz Institute for Functional Marine Biodiversity
+* [Curtis Huttenhower](http://huttenhower.sph.harvard.edu/), Harvard School of Public Health
+* [Tessa Pierce-Word](https://bluegenes.github.io/), University of California Davis
+* Tracy Teal, [Posit](https://posit.co)
+  
+
+## Workshop TAs
+
+* Alexander Henoch
+* Hanna Houts
+* Jia Liu
+* Bryshal Moore
+* Anneliek ter Horst
+* Nicolae Sapoval
+* [Sarah Teichman](https://github.com/svteichman)
+
+## Information
+
+### Code of Conduct and Accessibility
+- We operate under a [Code of Conduct](code-of-conduct), and [expect](expectations) cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
+- If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's Equal Employment Opportunity Coordinator Carol Hamel <chamel@mbl.edu>.
+
+<!--
+### Course Communications and Notes
+
+* Slack
+* Course etherpad for notes: 
+* Relevant papers: 
+* Additional resources
+* Course presentations
+-->
+
+## Schedule
+
+
+All activities are in Candle House room 104/105 unless otherwise noted. All times in EDT (UTC-4).
+
+"Open Lab" periods are times to practice something we've covered, work on your own things, talk with other folks, ask specific questions about data you may have, etc. Basically anything you'd like to do with the time 🙂 
+
+**Breaks**  
+There will be 20-minute breaks in the middle of each 3-hour block 👍 
+- Morning session break will be 10:30–10:50
+- Afternoon session break will be 3:30–3:50
+- Evening break (if we're all together) will be 8:30-8:50
+
+
+#### <a name="19"></a> Wed, 19 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| All day | **Arrival day!**  |  
+| 5 - 7 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
+| 7 - 9 pm | Evening welcome reception at Loeb Quad |
+
+#### <a name="20"></a> Thursday, 20 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="21"></a> Friday, 21 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="22"></a> Saturday, 22 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="23"></a> Sunday, 23 July
+
+No course activities!! Note breakfast may start late...
+
+Activities to consider -
+- Go to Falmouth and explore main street, or go see a movie! (The Whoosh Trolley will take you there)
+- Rent a bike and go up the Shining Sea Bikeway!
+- Go to Martha's Vineyard
+
+#### <a name="24"></a> Monday, 24 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="25"></a> Tuesday, 25 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="26"></a> Wednesday, 26 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="27"></a> Thursday, 27 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="28"></a> Friday, 28 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+
+#### <a name="29"></a> Saturday, 29 July
