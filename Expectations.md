@@ -1,7 +1,7 @@
-# Guidelines & Expectations for Attendees of the STAMPS 2022 course in any capacity
+# Guidelines & Expectations for Attendees of the STAMPS 2023 course in any capacity
 
 ## Introduction
-Everyone who participates in the STAMPS 2022 workshop shares the responsibility of creating a welcoming environment for learning and networking. As such, we would like to outline workshop guidelines for everyone and expectations for people based on their participation role below. 
+Everyone who participates in the STAMPS 2023 workshop shares the responsibility of creating a welcoming environment for learning and networking. As such, we would like to outline workshop guidelines for everyone and expectations for people based on their participation role below. 
 
 > **Note:** *All STAMPS participants must follow the event [Code of Conduct](code-of-conduct).* Our first priority is to provide and sustain a safe and welcoming environment for learning and teaching!  
 
