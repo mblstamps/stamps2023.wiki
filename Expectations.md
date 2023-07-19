@@ -8,27 +8,27 @@ Everyone who participates in the STAMPS 2023 workshop shares the responsibility 
 ## Workshop Guidelines 
 1. **Our primary commitment is to learn from each other.** We will listen to each other and talk *to* each other, rather than *at* each other. We acknowledge differences amongst us in backgrounds, skills, interests, and values. We realize that it is these very differences that will increase our awareness and understanding through this process.
 
- 2. **We all share responsibility for including everyone in the discussion.** Be mindful of taking up much more space than others. Empower yourself to speak up when others are dominating the conversation.
+2. **We all share responsibility for including everyone in the discussion.** Be mindful of taking up much more space than others. Empower yourself to speak up when others are dominating the conversation.
 
- 3. **Confidentiality.** We want to create an atmosphere for open, honest exchange. Unless it is an actionable item or specifically indicated on notecards, we will not share beyond this room without permission.
+3. **Confidentiality.** We want to create an atmosphere for open, honest exchange. Unless it is an actionable item or specifically indicated on notecards, we will not share beyond this room without permission.
 
- 4. **Do not demean, devalue, or "put down" people** for their experiences, lack of experiences, difference in interpretation of those experiences, or choice of computer or software.
+4. **Do not demean, devalue, or "put down" people** for their experiences, lack of experiences, difference in interpretation of those experiences, or choice of computer or software.
 
- 5. **Expect a range of emotions to be present, though not always visible.** The workshop has long days and can be very intense for us and those around us.
+5. **Expect a range of emotions to be present, though not always visible.** The workshop has long days and can be very intense for us and those around us.
 
- 6. **Trust that people are always doing the best they can.** We will give each other the benefit of the doubt. We will assume we are all trying our hardest and that our intentions are good even when the impact is not. **Consider being wrong**, and accept responsibility for the consequences of our actions, regardless of their intentions. 
+6. **Trust that people are always doing the best they can.** We will give each other the benefit of the doubt. We will assume we are all trying our hardest and that our intentions are good even when the impact is not. **Consider being wrong**, and accept responsibility for the consequences of our actions, regardless of their intentions. 
 
- 7. **Challenge the idea and not the person, and expect to have your perspectives challenged by others.** If we wish to challenge something that has been said, we will challenge the idea or the practice referred to, not the individual sharing this idea or practice. 
+7. **Challenge the idea and not the person, and expect to have your perspectives challenged by others.** If we wish to challenge something that has been said, we will challenge the idea or the practice referred to, not the individual sharing this idea or practice. 
 
- 8. **Speak your discomfort.** If something is bothering you, please share this with the group, your helper/instructor/coordinators.
+8. **Speak your discomfort.** If something is bothering you, please share this with the group, your helper/instructor/coordinators.
 
- 9. **Expect and accept a lack of closure.** We will cover a myriad of topics throughout this workshop and not all questions will be answered or clear. Moreover, many questions don't have "answers", and just knowing that can be extremely helpful to us along with discussing what things should be considered when making a decision. 
+9. **Expect and accept a lack of closure.** We will cover a myriad of topics throughout this workshop and not all questions will be answered or clear. Moreover, many questions don't have "answers", and just knowing that can be extremely helpful to us along with discussing what things should be considered when making a decision. 
 
- 10. **We are all a work in progress.** We will not assume that one comment or one opinion made at one time captures the whole of a person's character. We are all in the process of learning, including the facilitators.
+10. **We are all a work in progress.** We will not assume that one comment or one opinion made at one time captures the whole of a person's character. We are all in the process of learning, including the facilitators.
 
 ---
 
-## Expectations of event learners  
+## Expectations of event learners
 * Attendees are an active part of the workshop and help set the event atmosphere!
 * **Ask questions if they have them**, and be aware how their questions may impact others  
     * Raise their hand 
