@@ -1,5 +1,5 @@
 
-<h1>Welcome to the STAMPS 2022 wiki!</h1>
+<h1>Welcome to the STAMPS 2023 wiki!</h1>
 
 This page is the central hub for all things STAMPS 2023! 🙂 
 
