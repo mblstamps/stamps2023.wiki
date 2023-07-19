@@ -132,7 +132,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 
 #### <a name="23"></a> Sunday, 23 July
 
-No course activities!! Note breakfast may start late...
+No course activities!!
 
 Activities to consider -
 - Go to Falmouth and explore main street, or go see a movie! (The Whoosh Trolley will take you there)
