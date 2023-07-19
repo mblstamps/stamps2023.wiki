@@ -66,7 +66,7 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 
 ## Schedule
 
-## Daily schedule links for STAMPS 2023
+### Daily schedule links for STAMPS 2023
 
 * [19 July - Wednesday](#20)
 * [20 July - Thursday](#20)
@@ -80,7 +80,7 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 * [28 July – Friday](#28)  
 * [29 July – Saturday](#29)  
 
-## Schedule overview!
+### Schedule overview!
 
 |  | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
 -- | -- | -- | -- | --
