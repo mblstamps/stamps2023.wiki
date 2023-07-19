@@ -26,7 +26,9 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 
 ---
 
-## Workshop Instructors and Lecturers
+## General Cousre Information
+
+### Workshop Instructors and Lecturers
 
 * [Titus Brown](http://ivory.idyll.org/lab/), University of California Davis
 * [Amy Willis](http://statisticaldiversitylab.com/), University of Washington
@@ -38,7 +40,7 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 * Tracy Teal, [Posit](https://posit.co)
   
 
-## Workshop TAs
+### Workshop TAs
 
 * Alexander Henoch
 * Hanna Houts
@@ -47,8 +49,6 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 * Anneliek ter Horst
 * Nicolae Sapoval
 * [Sarah Teichman](https://github.com/svteichman)
-
-## Information
 
 ### Code of Conduct and Accessibility
 - We operate under a [Code of Conduct](code-of-conduct), and [expect](expectations) cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
