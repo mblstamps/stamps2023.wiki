@@ -22,7 +22,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ## Accessing our cloud computers
 
-CTBFIX: Links to accessing our cloud computers can be found on this page: https://hackmd.io/@astrobiomike/STAMPS2022-cloud-links
+CTBFIX: Links to accessing our cloud computers can be found on this page: [TBD]
 
 ---
 
