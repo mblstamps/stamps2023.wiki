@@ -36,7 +36,7 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 * [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center (remote)
 * [A. Murat Eren (Meren)](https://meren.org/), Helmholtz Institute for Functional Marine Biodiversity
 * [Curtis Huttenhower](http://huttenhower.sph.harvard.edu/), Harvard School of Public Health
-* [Tessa Pierce-Word](https://bluegenes.github.io/), University of California Davis
+* [Tessa Pierce-Ward](https://bluegenes.github.io/), University of California Davis
 * Tracy Teal, [Posit](https://posit.co)
   
 
