@@ -52,7 +52,7 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 
 ### Code of Conduct and Accessibility
 - We operate under a [Code of Conduct](code-of-conduct), and [expect](expectations) cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
-- If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's Equal Employment Opportunity Coordinator Carol Hamel <chamel@mbl.edu>.
+- Questions? Concerns? Please contact Amy Willis or Titus Brown or MBL’s Equal Employment Opportunity Coordinator at 508-289-7378 / [eeo@mbl.edu](mailto:eeo@mbl.edu) immediately.
 
 <!--
 ### Course Communications and Notes
