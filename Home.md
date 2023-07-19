@@ -26,7 +26,7 @@ CTBFIX: Links to accessing our cloud computers can be found on this page: https:
 
 ---
 
-## General Cousre Information
+## General Course Information
 
 ### Workshop Instructors and Lecturers
 
