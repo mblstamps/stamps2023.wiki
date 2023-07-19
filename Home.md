@@ -22,9 +22,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ## Accessing our cloud computers
 
-CTBFIX: Links to accessing our cloud computers can be found on this page: [TBD]
-
----
+The Web page locations for our cloud computers can be found [here](https://hackmd.io/oz5sTY9KRCqdHHkM9iNJyg?view)!
 
 ## General Course Information
 
