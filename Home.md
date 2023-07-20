@@ -122,6 +122,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am - noon | [OTUs and ASVs](https://github.com/mblstamps/stamps2023/files/12101354/STAMPS23_OTUsASVs.pdf) <br> DADA2 workflow: [Slides and Rmarkdown](https://figshare.com/ndownloader/articles/20363616/versions/2) <br> (Ben Callahan) |
 
 #### <a name="22"></a> Saturday, 22 July
 
