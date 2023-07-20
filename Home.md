@@ -118,7 +118,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am | [Welcome and Orientation!](https://github.com/mblstamps/stamps2023/blob/main/day1/STAMPS-2023-orientation.pdf) - Amy and Titus
-| 9:45am | A brief history of everything - Tracy
+| 9:45am | [A brief history of everything](https://docs.google.com/presentation/d/1fvfYRzwwTq8InWCbY2zGxAlztpHLT3ZqSEaTwu09AQI/edit#slide=id.p) - Tracy
 | 10:30am | break |
 | 10:50am | Overview of microbial ecology data generation and analysis - Titus |
 | noon | lunch! | 
