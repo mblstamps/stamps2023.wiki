@@ -129,6 +129,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 2pm - 5pm | [Contamination in Microbiome Sequencing](https://github.com/mblstamps/stamps2023/files/12101630/STAMPS23_decontam.pdf) <br> decontam lab: [Feline bile](https://github.com/mblstamps/stamps2023/wiki/decontam-lab-%E2%80%90-Feline-bile) <br> (Ben Callahan)|
 
 #### <a name="23"></a> Sunday, 23 July
 
