@@ -45,7 +45,7 @@ The Web page locations for our cloud computers can be found [here](https://hackm
 * Jia Liu
 * Bryshal Moore
 * Anneliek ter Horst
-* Nicolae Sapoval
+* Nicolae Sapoval ([github](https://github.com/nsapoval), [blog](https://nsapoval.com/)), Rice University
 * [Sarah Teichman](https://github.com/svteichman)
 
 ### Code of Conduct and Accessibility
