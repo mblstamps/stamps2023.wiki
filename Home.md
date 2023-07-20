@@ -127,7 +127,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 | 3:50pm | (UNIX continued) - [remote computing slides](https://github.com/mblstamps/stamps2023/blob/main/day1/2023-stamps-session2-intro-remote-computing.pdf) | 
 | 4:45pm | Lightning talks intro! - Tracy - [SIGN UP HERE](https://docs.google.com/forms/d/e/1FAIpQLSf_mSXP9R4P_6QLZm9EcJERBY83-Sjt2tqwif4ZgNOcbC4laA/viewform)|
 | 5pm | dinner! |
-| 7pm | R and RStudio - Hannah and Sarah <br> [zip file](https://github.com/mblstamps/stamps2023/blob/main/day1/intro_R.zip)|
+| 7pm | R and RStudio - Hannah and Sarah <br> [slides](https://raw.githubusercontent.com/mblstamps/stamps2023/main/day1/intro_R/R-presentation.html) <br> [zip file](FIX LINK)|
 
 #### <a name="21"></a> Friday, 21 July
 
