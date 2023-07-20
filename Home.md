@@ -122,7 +122,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 | 10:30am | break |
 | 10:50am | [Overview of microbial ecology data generation and analysis](https://hackmd.io/b7mRJcg3QKukgesX-Z3kHw?view) - Titus |
 | noon | lunch! | 
-| 2pm | [Intro to remote computing & UNIX command line](https://hackmd.io/qtds9NkrTHSKnrrh2_I64Q?view) - Titus and Tessa |
+| 2pm | [Intro to remote computing & UNIX command line](https://hackmd.io/vJKO85dLRF-kxEi5bxRs8Q?view) - Titus and Tessa |
 | 3:30pm-3:50pm | break |
 | 3:50pm | (UNIX continued)
 | 4:45pm | Lightning talks intro! - Tracy |
