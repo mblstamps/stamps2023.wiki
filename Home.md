@@ -83,7 +83,7 @@ The Web page locations for our cloud computers can be found [here](https://hackm
   | (theme) | morning (9-noon) | afternoon (2-5pm) | evening (7-9pm)
 -- | -- | -- | -- | --
 Wed 19 July |   | - | - | welcome reception
-Thu 20 July | intro | Introductions and expectations | Data analysis in UNIX (Titus, Tessa) | Data analysis with R (Hannah and Sarah)
+Thu 20 July | intro | Introductions and expectations | Data analysis in UNIX (Titus, Tessa) | Data analysis with R (Hannah and Sarah)[R lesson materials](https://github.com/mblstamps/stamps2023/blob/main/day1/intro_R.zip)  [slides](https://github.com/mblstamps/stamps2023/blob/main/day1/intro_R/R-presentation.pdf)
 Fri 21 July | basics 16S | Analyzing 16S data (Ben) | Analyzing 16S data (Ben) | Lightning talks!
 Sat 22 July | basics 16S | Data analysis with R (Hannah, Sarah, and Bry) | Contamination (Ben) | Lightning talks!
 Sun 23 July | free day | - | - | -
