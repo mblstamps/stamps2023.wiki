@@ -117,6 +117,17 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am | [Welcome and Orientation!](https://github.com/mblstamps/stamps2023/blob/main/day1/STAMPS-2023-orientation.pdf) - Amy and Titus
+| 9:45am | A brief history of everything - Tracy
+| 10:30am | break |
+| 10:50am | Overview of microbial ecology data generation and analysis - Titus |
+| noon | lunch! | 
+| 2pm | Intro to remote computing & UNIX command line - Titus and Tessa |
+| 3:30pm-3:50pm | break |
+| 3:50pm | (UNIX continued)
+| 4:45pm | Lightning talks intro! - Tracy |
+| 5pm | dinner! |
+| 7pm | R and RStudio - Hannah and Sarah |
 
 #### <a name="21"></a> Friday, 21 July
 
