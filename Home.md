@@ -141,7 +141,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 7pm | More data analysis with R <br> (Hannah Houts, Bry Moore, and Sarah Teichman) |
+| 9am - noon | More data analysis with R <br> (Hannah Houts, Bry Moore, and Sarah Teichman) |
 | 2pm - 5pm | [Contamination in Microbiome Sequencing](https://github.com/mblstamps/stamps2023/files/12101630/STAMPS23_decontam.pdf) <br> decontam lab: [Feline bile](https://github.com/mblstamps/stamps2023/wiki/decontam-lab-%E2%80%90-Feline-bile) <br> (Ben Callahan)|
 | 7pm - 10pm | Lightning talks <br> [Sign up here!](https://docs.google.com/forms/d/e/1FAIpQLSf_mSXP9R4P_6QLZm9EcJERBY83-Sjt2tqwif4ZgNOcbC4laA/viewform)|
 
@@ -158,25 +158,40 @@ Activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am - noon | Details to come... |
+| 2pm - 5pm | Details to come... |
+| 7pm - 10pm | Details to come... |
 
 #### <a name="25"></a> Tuesday, 25 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am - noon | Details to come... |
+| 2pm - 5pm | Details to come... |
+| 7pm - 10pm | Details to come... |
 
 #### <a name="26"></a> Wednesday, 26 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am - noon | Details to come... |
+| 2pm - 5pm | Details to come... |
+| 7pm - 10pm | Details to come... |
 
 #### <a name="27"></a> Thursday, 27 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am - noon | Details to come... |
+| 2pm - 5pm | Details to come... |
+| 7pm - 10pm | Details to come... |
 
 #### <a name="28"></a> Friday, 28 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 9am - noon | Details to come... |
+| 2pm - 5pm | Details to come... |
+| 7pm - 10pm | Details to come... |
 
 #### <a name="29"></a> Saturday, 29 July
