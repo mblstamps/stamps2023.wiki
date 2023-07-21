@@ -135,12 +135,15 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 |:-------------:|:-------------:|
 | 9am - noon | [OTUs and ASVs](https://github.com/mblstamps/stamps2023/files/12101354/STAMPS23_OTUsASVs.pdf) <br> DADA2 workflow: [Slides and Rmarkdown](https://figshare.com/ndownloader/articles/20363616/versions/2) <br> (Ben Callahan) |
 | 2pm - 5pm | [Long-read Amplicon Sequencing](https://github.com/mblstamps/stamps2023/files/12101416/STAMPS23_LRAS.pdf) <br> DADA2 lab: [Illumina paired-end 16S](https://github.com/mblstamps/stamps2023/wiki/DADA2-lab-%E2%80%90-Illumina-Paired%E2%80%90end-16S) or [Pacbio HiFi 16S](https://github.com/mblstamps/stamps2023/wiki/DADA2-lab-%E2%80%90-Pacbio-HiFi-16S) <br> (Ben Callahan)|
+| 7pm - 10pm | Lightning talks <br> [Sign up here!](https://docs.google.com/forms/d/e/1FAIpQLSf_mSXP9R4P_6QLZm9EcJERBY83-Sjt2tqwif4ZgNOcbC4laA/viewform)|
 
 #### <a name="22"></a> Saturday, 22 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
+| 7pm | More data analysis with R <br> (Hannah Houts, Bry Moore, and Sarah Teichman) |
 | 2pm - 5pm | [Contamination in Microbiome Sequencing](https://github.com/mblstamps/stamps2023/files/12101630/STAMPS23_decontam.pdf) <br> decontam lab: [Feline bile](https://github.com/mblstamps/stamps2023/wiki/decontam-lab-%E2%80%90-Feline-bile) <br> (Ben Callahan)|
+| 7pm - 10pm | Lightning talks <br> [Sign up here!](https://docs.google.com/forms/d/e/1FAIpQLSf_mSXP9R4P_6QLZm9EcJERBY83-Sjt2tqwif4ZgNOcbC4laA/viewform)|
 
 #### <a name="23"></a> Sunday, 23 July
 
