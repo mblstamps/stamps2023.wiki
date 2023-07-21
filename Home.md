@@ -124,7 +124,7 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 | noon | lunch! | 
 | 2pm | [Intro to remote computing & UNIX command line](https://hackmd.io/vJKO85dLRF-kxEi5bxRs8Q?view) - Titus and Tessa |
 | 3:30pm-3:50pm | break |
-| 3:50pm | (UNIX continued) - [remote computing slides](https://github.com/mblstamps/stamps2023/blob/main/day1/2023-stamps-session2-intro-remote-computing.pdf) [intro to shell](https://hackmd.io/qtds9NkrTHSKnrrh2_I64Q?view) | 
+| 3:50pm | (UNIX continued) - [remote computing slides](https://github.com/mblstamps/stamps2023/blob/main/day1/2023-stamps-session2-intro-remote-computing.pdf) <br> [intro to shell](https://hackmd.io/qtds9NkrTHSKnrrh2_I64Q?view) | 
 | 4:45pm | Lightning talks intro! - Tracy - [SIGN UP HERE](https://docs.google.com/forms/d/e/1FAIpQLSf_mSXP9R4P_6QLZm9EcJERBY83-Sjt2tqwif4ZgNOcbC4laA/viewform)|
 | 5pm | dinner! |
 | 7pm | R and RStudio - Hannah and Sarah <br> [R lesson materials](https://github.com/mblstamps/stamps2023/blob/main/day1/intro_R.zip) <br> [slides](https://github.com/mblstamps/stamps2023/blob/main/day1/intro_R/R-presentation.pdf)
