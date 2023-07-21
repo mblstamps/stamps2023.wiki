@@ -10,7 +10,7 @@ Together, we proposed norms and ground rules to guide our interactions, which we
     - Arrive ready to focus and engage 
     - Share the learning space; step up and step back
 
-## Additional norms for the STAMPS instructional team
+# Additional norms for the STAMPS instructional team
 
 - Demonstrate humility and respect for learners, for example,
     - by checking in with the room, and adjusting speed and goals for the sessions
