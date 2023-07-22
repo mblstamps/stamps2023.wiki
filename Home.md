@@ -142,7 +142,8 @@ There will be 20-minute breaks in the middle of each 3-hour block 👍
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | More data analysis skills <br> (Hannah Houts, Bry Moore, and Sarah Teichman) <br> [Working w CSVs](https://hackmd.io/qtds9NkrTHSKnrrh2_I64Q?view#Section-2-Working-with-files-CSV-scavenger-hunt) <br> phyloseq and ggplot2 [lecture](https://hackmd.io/4Zpa35WESgG72gi325AbWw?view) and [lab](https://hackmd.io/zJsxe3LcTVy5ZI6wSSDnqw?view) |
-| 2pm - 5pm | [Contamination in Microbiome Sequencing](https://github.com/mblstamps/stamps2023/files/12101630/STAMPS23_decontam.pdf) <br> decontam lab: [Feline bile](https://github.com/mblstamps/stamps2023/wiki/decontam-lab-%E2%80%90-Feline-bile) <br> (Ben Callahan)|
+| 2pm - 5pm | [Contamination in Microbiome Sequencing](https://github.com/mblstamps/stamps2023/files/12136919/STAMPS23_decontam.pdf) <br> decontam lab: [Feline bile](https://github.com/mblstamps/stamps2023/wiki/decontam-lab-%E2%80%90-Feline-bile) <br> (Ben Callahan)|
+
 | 7pm - 10pm | Lightning talks <br> [Sign up here!](https://docs.google.com/forms/d/e/1FAIpQLSf_mSXP9R4P_6QLZm9EcJERBY83-Sjt2tqwif4ZgNOcbC4laA/viewform)|
 
 #### <a name="23"></a> Sunday, 23 July
