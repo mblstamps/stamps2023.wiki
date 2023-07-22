@@ -24,7 +24,7 @@ download.file("https://figshare.com/ndownloader/files/41617905",
 # Where is the freshly downloaded data?
 list.files()
 setwd("PATH")
-# REPLACE PATH with the path to the unzipped directory containing the gzipped fastqs
+# REPLACE PATH with the path to downloaded .rda object
 # Challenge: Define the path both as a relative path and as an absolute path.
 
 # Load the pre-processed 16S sequencing data (DADA2)
