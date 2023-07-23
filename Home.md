@@ -32,7 +32,7 @@ The Web page locations for our cloud computers can be found [here](https://hackm
 * [Amy Willis](http://statisticaldiversitylab.com/), University of Washington
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
 * [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center (remote)
-* [A. Murat Eren (Meren)](https://meren.org/), Helmholtz Institute for Functional Marine Biodiversity
+* [A. Murat Eren (Meren)](https://merenlab.org/), Helmholtz Institute for Functional Marine Biodiversity
 * [Curtis Huttenhower](http://huttenhower.sph.harvard.edu/), Harvard School of Public Health
 * [Tessa Pierce-Ward](https://bluegenes.github.io/), University of California Davis
 * Tracy Teal, [Posit](https://posit.co)
