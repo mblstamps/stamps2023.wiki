@@ -161,7 +161,7 @@ Activities to consider -
 |:-------------:|:--|
 | 9am - noon | * A brief introduction to [anvi'o](https://anvio.org) :: [**slides**](https://github.com/mblstamps/stamps2023/files/12138793/01-a-brief-introduction-to-anvio.pdf) <br> * Introduction to shotgun metagenomics and read recruitment :: [**slides**](https://github.com/mblstamps/stamps2023/files/12138796/02-shotgun-mgx-and-read-recruitment.pdf)<br> * Introduction to core concepts in genome-resolved metagenomics :: [**slides**](https://github.com/mblstamps/stamps2023/files/12138808/03-genome-resolved-metagenomics.pdf) |
 | 2pm - 5pm | * Introduction to pangenomics :: [**slides**](https://github.com/mblstamps/stamps2023/files/12138811/04-introduction-to-pangenomics.pdf) <br> * Tutorial on pangenomics :: [**online resource**](https://merenlab.org/tutorials/vibrio-jasicida-pangenome/) |
-| 7pm - 10pm | * Tutorial on pangenomics (continued) |
+| 7pm - 10pm | [Assembly Exercise](https://hackmd.io/EnOkdpyoRC6-7acmrsA5Nw?view) & [Assembly Hands-On](https://hackmd.io/ySOr7OgWQ7WP5HawYOPzqA?view); Tutorial on pangenomics (continued) |
 
 
 #### <a name="25"></a> Tuesday, 25 July
