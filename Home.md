@@ -168,7 +168,7 @@ Activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Details to come... |
+| 9am - noon | [K-mers and Taxonomic Profiling](https://hackmd.io/0ErEGoopTHaSwyRVoDovdg?view) |
 | 2pm - 5pm | Details to come... |
 | 7pm - 10pm | Details to come... |
 
