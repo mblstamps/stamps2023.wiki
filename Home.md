@@ -168,7 +168,7 @@ Activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | [K-mer-based Analyses](https://hackmd.io/0ErEGoopTHaSwyRVoDovdg?view) |
+| 9am - noon | K-mer-based Analyses <br> [**slides**](https://osf.io/gb2ke/download) & [**hands-on**](https://hackmd.io/0ErEGoopTHaSwyRVoDovdg?view) |
 | 2pm - 5pm | Details to come... |
 | 7pm - 10pm | Details to come... |
 
