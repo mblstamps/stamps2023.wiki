@@ -177,7 +177,7 @@ Activities to consider -
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | Statistics bootcamp <br> [slides](https://github.com/statdivlab/stamps2023/blob/main/lectures/bootcamp-2023.pdf) |
-| 2pm - 5pm | Details to come... |
+| 2pm - 5pm | Bias lecture <br> Estimation lecture <br> [labs](https://github.com/mblstamps/stamps2023/wiki/Statistics-Labs)|
 | 7pm - 10pm | Details to come... |
 
 #### <a name="27"></a> Thursday, 27 July
