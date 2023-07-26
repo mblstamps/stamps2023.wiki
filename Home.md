@@ -170,7 +170,7 @@ Activities to consider -
 |:-------------:|:-------------:|
 | 9am - noon | K-mer-based Analyses <br> [**slides**](https://osf.io/gb2ke/download) & [**hands-on**](https://hackmd.io/0ErEGoopTHaSwyRVoDovdg?view) | [Titus slides on subspecies analysis](https://osf.io/6ybh5) |
 | 2pm - 5pm | Details to come... |
-| 7pm - 10pm | Lightning talks <br> [Organization in RStudio](https://hackmd.io/b8bh6JfpS5u_gRw3FbJ88Q?view) |
+| 7pm - 10pm | Lightning talks <br> [Organization in RStudio](https://hackmd.io/b8bh6JfpS5u_gRw3FbJ88Q?view) <br> [Running workflows](https://hackmd.io/yaqyl1XXRaOsDZrdCJcvhQ?view)|
 
 #### <a name="26"></a> Wednesday, 26 July
 
