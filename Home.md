@@ -184,7 +184,7 @@ Activities to consider -
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Statistical estimation of diversity <br> [labs](https://github.com/mblstamps/stamps2023/wiki/Statistics-Labs) |
+| 9am - noon | Statistical estimation of diversity <br> [slides](https://github.com/statdivlab/stamps2023/blob/main/lectures/diversity-2023.pdf)<br> [labs](https://github.com/mblstamps/stamps2023/wiki/Statistics-Labs) |
 | 2pm - 5pm | Details to come... |
 | 7pm - 10pm | Details to come... |
 
