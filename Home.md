@@ -185,7 +185,7 @@ Activities to consider -
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | Statistical estimation of diversity <br> [slides](https://github.com/statdivlab/stamps2023/blob/main/lectures/diversity-2023.pdf)<br> [labs](https://github.com/mblstamps/stamps2023/wiki/Statistics-Labs) |
-| 2pm - 5pm | Details to come... |
+| 2pm - 5pm | BioBakery <br> [link to slides](https://docs.google.com/spreadsheets/d/1q9iwVjffbS72YJrX5mH8IWRXob7pt3snQE2kAp4Yuac/edit#gid=0) |
 | 7pm - 10pm | Details to come... |
 
 #### <a name="28"></a> Friday, 28 July
