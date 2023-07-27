@@ -186,14 +186,17 @@ Activities to consider -
 |:-------------:|:-------------:|
 | 9am - noon | Statistical estimation of diversity <br> [slides](https://github.com/statdivlab/stamps2023/blob/main/lectures/diversity-2023.pdf)<br> [labs](https://github.com/mblstamps/stamps2023/wiki/Statistics-Labs) |
 | 2pm - 5pm | BioBakery <br> [link to slides](https://docs.google.com/spreadsheets/d/1q9iwVjffbS72YJrX5mH8IWRXob7pt3snQE2kAp4Yuac/edit#gid=0) |
-| 7pm - 10pm | Details to come... |
+| 7pm - 10pm | more delicious BioBakery work |
 
 #### <a name="28"></a> Friday, 28 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Details to come... |
-| 2pm - 5pm | Details to come... |
-| 7pm - 10pm | Details to come... |
+| 9am - noon | Shotgun re-re-revisited (Titus); open lab with Curtis, Amy, Tessa, Ben, et al. |
+| 2pm - 5pm | Connecting data types to questions with tools (Tessa); course faculty Q&A |
+| 6:30pm - 7:45pm | Grab a refreshment and graduate! |
+| 8pm - 9pm | MBL-wide Friday night lecture: ["Blindspots to Inclusion in Environmental and Ocean Sciences"](https://www.mbl.edu/events?trumbaEmbed=view%3Devent%26eventid%3D166723584) - Karlisa Callwood  (Lillie Auditorium) |
+| 9pm onwards | Grab more refreshments! |
+
 
 #### <a name="29"></a> Saturday, 29 July
