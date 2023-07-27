@@ -194,7 +194,7 @@ Activities to consider -
 |:-------------:|:-------------:|
 | 9am - noon | Shotgun re-re-revisited (Titus); open lab with Curtis, Amy, Tessa, Ben, et al. |
 | 2pm - 5pm | Connecting data types to questions with tools (Tessa); course faculty Q&A |
-| 6:30pm - 7:45pm | Grab a refreshment and graduate! |
+| **6:30pm - 7:45pm** | Refreshments and graduation ceremony! (Loeb tent; where we did our welcome) |
 | 8pm - 9pm | MBL-wide Friday night lecture: ["Blindspots to Inclusion in Environmental and Ocean Sciences"](https://www.mbl.edu/events?trumbaEmbed=view%3Devent%26eventid%3D166723584) - Karlisa Callwood  (Lillie Auditorium) |
 | 9pm onwards | Grab more refreshments! |
 
